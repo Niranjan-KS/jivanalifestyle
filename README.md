@@ -94,7 +94,7 @@ A configurable furniture component storefront featuring:
 |---|---|
 | Frontend | React |
 | Build Tool | Vite |
-| Programming Language | JavaScript |
+| Programming Language | JavaScript, Typescript |
 | Backend | Node.js |
 | Web Framework | Express.js |
 | Database | PostgreSQL |
