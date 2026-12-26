@@ -453,43 +453,43 @@ purchase-related decisions.
 
 ### Jivana Lifestyle
 
-![Jivana Lifestyle](screenshots/jivana-homepage.png)
+![Jivana Lifestyle](jivana-homepage.png)
 
 ### Haus of Avu
 
-![Haus of Avu](screenshots/haus-of-avu.png)
+![Haus of Avu](haus-of-avu.png)
 
 ### Bauerkraft Shop
 
-![Bauerkraft Shop](screenshots/bauerkraft-shop.png)
+![Bauerkraft Shop](bauerkraft-shop.png)
 
 ### Interactive 3D Customization
 
-![3D Product Customization](screenshots/3d-customization.png)
+![3D Product Customization](3d-customization.png)
 
 ### Image-Based Product Customization
 
-![Image Customization](screenshots/image-customization.png)
+![Image Customization](image-customization.png)
 
 ### 3D Furniture Space Visualization
 
-![3D Space Visualization](screenshots/space-visualization.png)
+![3D Space Visualization](space-visualization.png)
 
 ### Shopping Cart
 
-![Shopping Cart](screenshots/cart.png)
+![Shopping Cart](cart.png)
 
 ### Wishlist and Favourites
 
-![Wishlist](screenshots/wishlist.png)
+![Wishlist](wishlist.png)
 
 ### Centralized Customer Account
 
-![Customer Account](screenshots/customer-account.png)
+![Customer Account](customer-account.png)
 
 ### Order Tracking
 
-![Order Tracking](screenshots/order-tracking.png)
+![Order Tracking](order-tracking.png)
 
 ---
 
